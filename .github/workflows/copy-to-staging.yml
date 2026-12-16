@@ -9,7 +9,7 @@ name: Copy jobs to staging
 # STAGING_SUPABASE_SERVICE_ROLE_KEY.
 #
 # Run it from Actions -> Copy jobs to staging -> Run workflow, or directly at
-# https://github.com/jey-breeze/jobmatch/actions/workflows/copy-to-staging.yml
+# https://github.com/WeavioSF/Weavio/actions/workflows/copy-to-staging.yml
 
 on:
   workflow_dispatch:
